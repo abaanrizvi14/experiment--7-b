@@ -1,5 +1,5 @@
-//Amaan Qureshi, Uin:-251P091
-//Roll No:-16,F.E,Div:-D
+//Abaan syed  Uin:-251P112
+//Roll No:-34,F.E,Div:-D
  #include <stdio.h>
 
 void addMatrix(int m1[2][5], int m2[2][5], int result[2][5]) {
@@ -39,3 +39,4 @@ int main() {
 
     return 0;
 }
+
